@@ -7,23 +7,42 @@
 
 
 ##Test (Station check)(1)
-1. Select the BasicSmithingStation/StandardSmithingStation
-2. Right click to check if it opens
+1. Fetch Smithing:BasicSmithingStation or Smithing:StandardSmithingStation via give item where item is either StandardSmithingStation or BasicSmithingStation
+2. Select the BasicSmithingStation/StandardSmithingStation
+3. Right click to check if it opens
 
 ##Test (Coal/Charcoal check)(2)
-1. Select the Coal and place it in the slot
-2. Check to see if the Station is Working
-3. Repeat step 1 and 2 with Charcoal
+1 Fetch Smithing:coal via give coal
+2. Select the Smithing:Coal and place it in the slot
+3. Check to see if the Station is Working
+4. Repeat step 2 and 3 with Charcoal
 
 ##Test (Heat dissipation check for Coal/Charcoal) (2)
-1. Place coal in the station
-2. Wait till it's consumed (Should take a while)
-3. Repeat 5 time with different items inside it
-4. Repeat step 1 2 and 3 with Charcoal
+1. Fetch the coal via give item. Item can be either coal or charcoal 
+2. Place Smithing:coal in the station
+3. Wait till it's consumed (Should take a while)
+4. Repeat 5 time with different items inside it
+5. Repeat step 1 2 3 and 4 with Charcoal
 
 ##Test (Making bars)(3)
-1. Place two pieces of Copper nuggets into the station
-2. Use a hammer too
-3. Place a Charcoal/coal for heat
+1. Get the pieces via give (Smithing:itemname) in this case the itemname can be bronze/tin/copper
+2. Place two pieces of Smithing:Coppernuggets into the station
+3. Place a hammer in the tool section of the UI
+4. Place a Charcoal/coal for heat
 4. Copper Bar should be made/ Verify correct bar is made
 5. Repeat 1 2 3 and 4 with Tin and Bronze nuggets
+
+##Test (Making a Basic Smithing Station) (1)
+1. Place two blocks of Cobblestone next to each other
+2. Use stone hammer on the top of them
+3. Check if the texture of both of the blocks change
+4. Check if the Smithing Station UI comes up when the player interacts with any of the two blocks
+5. Try to make a bar.
+
+##Test (Upgrade) (1)
+1. Fetch a copper structure via give copperstructure
+2. Fetch a basic smithing station via give BasicSmithingStation
+3. Place 3 blocks of copperstructure in the BasicSmithingStation (lower left corner)
+4. Now click upgrade button
+5. Check if replaced by standardsmithingstation (has 3 more input slots)
+6. Try to make a smithing:copperbar
