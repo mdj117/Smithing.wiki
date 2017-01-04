@@ -38,7 +38,7 @@
 
 ##Test (Making a Basic Smithing Station) (1)
 1. Place two blocks of Cobblestone next to each other
-2. Use stone hammer on the top of them
+2. Use copperforgehammer on the top of them
 3. Check if the texture of both of the blocks change
 4. Check if the Smithing Station UI comes up when the player interacts with any of the two blocks
 5. Try to make a bar.
