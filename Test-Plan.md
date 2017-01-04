@@ -11,8 +11,8 @@
 
 
 ##Test (Station check)(1)
-1. Fetch Smithing:BasicSmithingStation or Smithing:StandardSmithingStation via give item where item is either StandardSmithingStation or BasicSmithingStation
-2. Select the BasicSmithingStation/StandardSmithingStation
+1. Fetch PortableSmithingStation via give PortableSmithingStation
+2. Select the PortableSmithingStation
 3. Right click to check if it opens
 
 ##Test (Coal/Charcoal check)(2)
