@@ -50,3 +50,13 @@
 4. Now click upgrade button
 5. Check if replaced by standardsmithingstation (has 3 more input slots)
 6. Try to make a smithing:copperbar
+
+## Test (Tools)
+1. Fetch a 2 bars of copper via give copperbar
+2. Fetch a portable smithing station via give portablesmithingstation
+3. Fetch a copperforgehammer via give copperforgehammer
+4. Fetch a few pieces of charcoal via give charcoal
+5. Place 2 bars next to each other on the top left corner (4 block)
+6. Place a copperforgehammer in the tools section (the first line with 4 block)
+7. Place the pieces of charcoal in the block under the thermometer
+8. Wait a few second, the option to craft should be visible now on the top right corner  
