@@ -1,3 +1,7 @@
+#Fetching the module
+1. gradlew fetchModuleSmithing
+2. gradlew fetchModuleEquipmentSmithing
+
 ##Test (Running the game with the module)(1)
 1. Fetch the module using gradlew fetchModuleSmithing
 2. Run the game via gradlew game
