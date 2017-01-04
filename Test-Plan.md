@@ -16,7 +16,7 @@
 3. Right click to check if it opens
 
 ##Test (Coal/Charcoal check)(2)
-1 Fetch Smithing:coal via give coal
+1. Fetch Smithing:coal via give coal
 2. Select the Smithing:Coal and place it in the slot
 3. Check to see if the Station is Working
 4. Repeat step 2 and 3 with Charcoal
